@@ -1,8 +1,35 @@
 @import url("https://fonts.googleapis.com/css2?family=Raleway:wght@500&display=swap");
+
 body {
   margin: 0;
   font-family: "Raleway", serif !important;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-image: linear-gradient(to left, rgb(27 20 41), rgb(20 15 35));
+}
+
+/* Common full-screen background layer for reusable background components */
+.app-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  pointer-events: none;
+}
+
+.app-bg canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* explicit layers for stacking multiple backgrounds */
+.app-bg--back {
+  z-index: -3;
+}
+
+.app-bg--front {
+  z-index: -2;
 }
