@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my projects, skills and experience.
 
-🔗 Live site: https://your-domain-here
+🔗 Live site: https://portfolio.chenyuwu.tech/
 
 ## Overview
 
