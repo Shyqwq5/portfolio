@@ -8,19 +8,23 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone, I am <span className="purple">Chenyu Wu</span>.
-            <br />
-            I am currently living in <span className="purple">London, UK</span>.
-            <br />
-            I completed a Master of Research in Nanomaterials at <span className="purple">Imperial College London</span>.
-            <br />
-            <br />
-            Three years ago, I wrote my first line of code to automate chemical computations — since then, I’ve fallen in love with coding and programming to make life better.
-            <br />
-            I’m passionate about building products and exploring cutting-edge technologies. I’m currently applying AI across different business areas while also creating fun side projects.
-            <br />
-            Beyond coding, I enjoy hiking, rock climbing, mountaineering, bikepacking, and skiing.
-          </p>
+              Hi everyone, I’m <span className="purple">Chenyu Wu</span>.
+              <br />
+              I’m based in <span className="purple">London, UK</span>.
+              <br />
+              I hold a Master of Research from <span className="purple">Imperial College London</span>, where I developed a strong foundation in analytical thinking and computational methods.
+              <br />
+              <br />
+              I am a <span className="purple">Data Engineer</span> with a background in software engineering and applied data science.
+              My work focuses on building cloud-based data pipelines, ETL workflows and reliable data systems using Python, SQL and AWS technologies.
+              <br />
+              <br />
+              I also have experience working with machine learning and LLM-driven systems, which allows me to design data pipelines that effectively support analytics and AI-driven applications.
+              <br />
+              <br />
+              Outside of tech, I enjoy hiking, mountaineering, rock climbing, bikepacking and skiing.
+            </p>
+
           <ul>
             <li className="about-activity">
               <AiOutlineCheckCircle /> Hiking / Mountaineering
