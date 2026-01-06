@@ -830,3 +830,12 @@ button:focus {
 .fork-btn-inner::after {
   display: none !important;
 }
+
+#tsparticles {
+  pointer-events: none;
+}
+
+.contact-section {
+  position: relative;
+  z-index: 2;
+}
