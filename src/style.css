@@ -1,3 +1,92 @@
+* {
+  pointer-events: auto !important;
+}
+
+#tsparticles,
+#tsparticles *,
+#tsparticles canvas {
+  pointer-events: none !important;
+}
+
+
+.App,
+#scroll,
+#no-scroll {
+  pointer-events: none !important;
+}
+
+
+.App > *,
+#scroll > *,
+#no-scroll > * {
+  pointer-events: auto !important;
+}
+
+
+button,
+a,
+input,
+select,
+textarea,
+.btn,
+.btn-primary,
+.nav-link,
+.navbar-brand,
+.navbar-toggler,
+.navbar-nav,
+.navbar-nav *,
+.card,
+.card *,
+.project-card,
+.project-card *,
+.project-card-view,
+.project-card-view *,
+.container,
+.container *,
+.footer,
+.footer *,
+.footer-icons,
+.footer-icons a,
+.social-icons,
+.social-icons a,
+.home-social-icons,
+[role="button"],
+[href],
+[onclick] {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+}
+
+
+.App,
+#scroll,
+#no-scroll {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+
+p,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.card-text,
+.project-card-view p,
+.card-body,
+.card-body * {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+
+
+
 html {
   --section-background-color: var(--image-gradient);
 
@@ -268,7 +357,7 @@ button:focus {
 
 .home-section {
   position: relative;
-  z-index: -1;
+  z-index: 1;
   background-image: var(--image-gradient);
   background-position: top center;
   background-repeat: no-repeat;
@@ -493,7 +582,7 @@ button:focus {
 /* --------- */
 .project-section {
   position: relative !important;
-  z-index: -1;
+  z-index: 1 !important;
   padding-top: 150px !important;
   padding-bottom: 30px !important;
   background-image: var(--image-gradient) !important;
@@ -605,7 +694,7 @@ button:focus {
 
 .about-section {
   position: relative !important;
-  z-index: -1;
+  z-index: 1;
   padding-top: 150px !important;
   padding-bottom: 30px !important;
   background-image: var(--image-gradient) !important;
@@ -678,7 +767,7 @@ button:focus {
 
 .resume-section {
   position: relative !important;
-  z-index: -1;
+  z-index: 1;
   padding-top: 110px !important;
   padding-bottom: 30px !important;
   background-image: var(--image-gradient) !important;
@@ -839,3 +928,5 @@ button:focus {
   position: relative;
   z-index: 2;
 }
+
+
