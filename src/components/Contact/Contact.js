@@ -53,7 +53,7 @@ function Contact() {
 
               <div style={{ fontSize: "2.2rem", marginTop: "20px" }}>
                 <a
-                  href="mailto:shyqwq5@gmail.com"
+                  href="mailto:chenyu.wu.dev@gmail.com"
                   style={iconLinkStyle}
                   aria-label="Email"
                 >
